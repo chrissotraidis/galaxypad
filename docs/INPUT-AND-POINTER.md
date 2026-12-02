@@ -11,7 +11,7 @@ View / Select opens GalaxyPad's separate app pause overlay.
 layout editing, extra Wii buttons, button mapping and Gyro Cursor. The Touch
 Control Guide is under **Help & Feedback**. The New engine handles Star Ball and
 Ray from the main stick; manual Ball & Ray modes and the yellow tilt stick are
-hidden. See [current menu guide](../README.md#controls-and-the-three-dot-menu).
+hidden. See [the three-dot menu](#the-three-dot-menu) below.
 
 In 0.2.1, opening GalaxyPad menus, sheets or alerts pauses the New engine and
 audio until dismissal. The menu is not rebuilt while visible. This differs from
@@ -21,6 +21,46 @@ hands-on verification of the latest menu repair remain open.
 The dated calibration, virtual Wii Remote and runtime records below describe the
 Old engine and their original test builds; they are not current New engine
 pointer instructions or current release status.
+
+## The three-dot menu
+
+GalaxyPad adapts SunPad's touch controls, layout editor and native menu for Galaxy.
+Movement, pointer aim, A/B actions and Spin have distinct input paths.
+
+- **Display:** render resolution for the next launch, aspect ratio (restart
+  required), Smooth Motion and the FPS counter.
+- **Controls:** Touch and Controller sections. Use **Touch Control Settings… →
+  Move controls** to reposition and resize buttons, then choose **Done**.
+  **Reset This Device Layout** restores that device's positions and sizes.
+  While a controller hides the touch controls, **Show Touch Controls** leads the
+  menu, and **Controls → Touch → Auto-hide Touch Controls with Controller** turns
+  auto-hide on or off. Only the player 1 controller hides them.
+- **Controls → Gyro Cursor:** choose This Device or Controller, adjust response,
+  or recenter. Off is the default. The right stick adjusts aim, and holding a touch
+  takes priority. Physical drift and each controller's motion support still need
+  validation. See [gyro cursor](GYRO-CURSOR.md).
+- **Star Ball and Ray:** use the main stick with the New engine. Manual ride
+  modes and the yellow tilt stick are Old engine options and are hidden in
+  current PadMint gameplay.
+- **Audio:** main-volume presets and mute. Unmuting preserves your chosen level.
+- **Game Data & Saves:** status, import/reimport and removal of game data. When
+  managing data during gameplay, follow the prompt to close and reopen GalaxyPad
+  into its data-management screen. Saves are separate from imported game data.
+- **Engine (Next Launch):** New is the current engine. Old is marked unavailable
+  in PadMint builds because its game module is not included.
+- **Help & Feedback:** Touch Control Guide, Report a Problem, Share Diagnostic
+  Log, detailed performance logging and About.
+- **Stop Game:** stops the New engine. Reopen GalaxyPad to play again, and save in
+  the game first. Closing a menu resumes gameplay, and stopping is a separate action.
+
+Touch **+** or controller **Menu / Start** opens Galaxy's own pause screen.
+Controller **View / Select** opens the separate app pause overlay. Since 0.2.1,
+GalaxyPad's menus, sheets and alerts also pause the New engine and its audio.
+
+Custom touch positions survive default-layout updates. Automated tests do not
+prove physical multitouch usability. The iPad Simulator suite reports an overlap
+between the stick and the hidden 1 button, and the 0.2.1 menu repair does not change
+control positions. Full-game control coverage remains open.
 
 ## September 26: Old engine touch pointer calibration (historical)
 

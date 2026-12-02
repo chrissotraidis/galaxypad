@@ -2,7 +2,7 @@
 
 ## Playing the current release
 
-**GalaxyPad 0.2.3 (7219)** is the current iPhone/iPad release. Use **PadMint 0.5.2
+**GalaxyPad 0.2.4 (7220)** is the current iPhone/iPad release. Use **PadMint 0.5.2
 or newer** on an Apple silicon Mac to build your personal IPA, then import your
 own USA RMGE01 revision 0 WBFS image in the app. There is no public prebuilt IPA.
 
@@ -22,6 +22,7 @@ own USA RMGE01 revision 0 WBFS image in the app. There is no public prebuilt IPA
 
 ## Development and release records
 
+- [Building from source](BUILDING.md) covers the developer build, validation and the project map.
 - [Contributing](../CONTRIBUTING.md) and [agent instructions](../AGENTS.md) cover
   ownership, validation, private data and release checks.
 - [Dependencies](DEPENDENCIES.md), [credits](../CREDITS.md) and
